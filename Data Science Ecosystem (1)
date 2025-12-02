@@ -1,0 +1,161 @@
+{
+ "cells": [
+  {
+   "cell_type": "markdown",
+   "id": "5f4cbf6c-a20c-47be-9102-0070f8020e39",
+   "metadata": {},
+   "source": [
+    "# Data Science Tools and Ecosystem"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "7cc76a84-3194-4b6b-a42a-906bf0e0c633",
+   "metadata": {},
+   "source": [
+    "# In this notebook, Data Science Tools and Ecosystem are summarized."
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "247da19f-d338-49e6-b5fd-c59af34277f8",
+   "metadata": {},
+   "source": [
+    "# Some of the popular languages that Data Scientists use are:\n",
+    "1. python\n",
+    "1. R\n",
+    "1. java\n",
+    "1. SQL"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "7f9ba683-907d-460d-9b8a-a8f890584d86",
+   "metadata": {},
+   "source": [
+    "# Objectives:\n",
+    "- libraries in data science\n",
+    "- using jupyter notebooks effectively\n",
+    "- Understanding the various languages used in data science"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "5b455ce5-f255-4313-b292-8e97ad3fde91",
+   "metadata": {},
+   "source": [
+    "# Some of the commonly used libraries used by Data Scientists include:\n",
+    "1. NumPy\n",
+    "1. MatplotLib\n",
+    "1. Tensorflow\n",
+    "1. keras\n",
+    "1. Scikit-Learn\n",
+    "1. Pandas\n",
+    "1. plotly\n",
+    "1. Pytorch"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "2234a471-4a8d-4058-acf2-feb7b892e983",
+   "metadata": {},
+   "source": [
+    "| Data Science Tools |\n",
+    "|--------------------|\n",
+    "| python             |\n",
+    "| R                  |\n",
+    "| Excel              |\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "4cf11ac4-1be4-488d-8696-77d0cbb7d307",
+   "metadata": {},
+   "source": [
+    "### Below are a few examples of evaluating arithmetic expressions in Python"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 1,
+   "id": "a548dfbb-6f9e-4a3d-9617-95734109a0bf",
+   "metadata": {},
+   "outputs": [
+    {
+     "data": {
+      "text/plain": [
+       "17"
+      ]
+     },
+     "execution_count": 1,
+     "metadata": {},
+     "output_type": "execute_result"
+    }
+   ],
+   "source": [
+    "##This a simple arithmetic expression to mutiply then add integers\n",
+    "(3*4)+5"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 2,
+   "id": "62ce3bc2-54cc-43ff-a420-5580b191ae60",
+   "metadata": {},
+   "outputs": [
+    {
+     "data": {
+      "text/plain": [
+       "3.3333333333333335"
+      ]
+     },
+     "execution_count": 2,
+     "metadata": {},
+     "output_type": "execute_result"
+    }
+   ],
+   "source": [
+    "##This will convert 200 minutes to hours by diving by 60.\n",
+    "200/60"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "9741834d-5642-42d1-906e-3fc0fbc1621c",
+   "metadata": {},
+   "source": [
+    "## Author\n",
+    "Iheagba Favour"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "03ff017b-23f7-4df2-baac-2314f3038f22",
+   "metadata": {},
+   "outputs": [],
+   "source": []
+  }
+ ],
+ "metadata": {
+  "kernelspec": {
+   "display_name": "Python [conda env:base] *",
+   "language": "python",
+   "name": "conda-base-py"
+  },
+  "language_info": {
+   "codemirror_mode": {
+    "name": "ipython",
+    "version": 3
+   },
+   "file_extension": ".py",
+   "mimetype": "text/x-python",
+   "name": "python",
+   "nbconvert_exporter": "python",
+   "pygments_lexer": "ipython3",
+   "version": "3.13.5"
+  }
+ },
+ "nbformat": 4,
+ "nbformat_minor": 5
+}
